@@ -28,16 +28,16 @@
 <rect x="1215.0" y="502" width="440" height="92" rx="8" fill="#ffffff" stroke="#1e293b" stroke-width="3.5"/>
 <text x="1435.0" y="544.0" font-size="30" font-weight="700" fill="#1e293b" text-anchor="middle">Mathlib</text>
 <text x="1435.0" y="576.0" font-size="22" font-weight="400" fill="#64748b" text-anchor="middle">Shared foundation</text>
-<rect x="4" y="214.55172413793105" width="240" height="104" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="124.0" y="262.55172413793105" font-size="30" font-weight="400" fill="#1e293b" text-anchor="middle">Mathematicians</text>
-<text x="124.0" y="294.55172413793105" font-size="22" font-weight="400" fill="#64748b" text-anchor="middle">Field workshops</text>
-<line x1="252" y1="266.55172413793105" x2="272.0" y2="266.6" stroke="#64748b" stroke-width="3"/><polygon points="286,266.55172413793105 272.0,275.0 272.0,258.2" fill="#64748b"/>
-<rect x="294" y="214.55172413793105" width="330" height="104" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="459.0" y="262.55172413793105" font-size="30" font-weight="400" fill="#1e293b" text-anchor="middle">Field guides</text>
-<text x="459.0" y="294.55172413793105" font-size="22" font-weight="400" fill="#64748b" text-anchor="middle">Sources, results, dependencies</text>
-<line x1="632" y1="266.55172413793105" x2="652.0" y2="266.6" stroke="#64748b" stroke-width="3"/><polygon points="666,266.55172413793105 652.0,275.0 652.0,258.2" fill="#64748b"/>
-<rect x="674" y="214.55172413793105" width="240" height="104" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
-<text x="794.0" y="276.55172413793105" font-size="30" font-weight="400" fill="#1e293b" text-anchor="middle">AI formalization</text>
+<rect x="4" y="214.55172413793105" width="270" height="104" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="139.0" y="262.55172413793105" font-size="30" font-weight="400" fill="#1e293b" text-anchor="middle">Mathematicians</text>
+<text x="139.0" y="294.55172413793105" font-size="22" font-weight="400" fill="#64748b" text-anchor="middle">Field workshops</text>
+<line x1="282" y1="266.55172413793105" x2="302.0" y2="266.6" stroke="#64748b" stroke-width="3"/><polygon points="316,266.55172413793105 302.0,275.0 302.0,258.2" fill="#64748b"/>
+<rect x="324" y="214.55172413793105" width="310" height="104" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="479.0" y="262.55172413793105" font-size="30" font-weight="400" fill="#1e293b" text-anchor="middle">Field guides</text>
+<text x="479.0" y="294.55172413793105" font-size="22" font-weight="400" fill="#64748b" text-anchor="middle">Sources, results, dependencies</text>
+<line x1="642" y1="266.55172413793105" x2="662.0" y2="266.6" stroke="#64748b" stroke-width="3"/><polygon points="676,266.55172413793105 662.0,275.0 662.0,258.2" fill="#64748b"/>
+<rect x="684" y="214.55172413793105" width="230" height="104" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="2"/>
+<text x="799.0" y="276.55172413793105" font-size="30" font-weight="400" fill="#1e293b" text-anchor="middle">AI formalization</text>
 <line x1="922" y1="266.55172413793105" x2="1059.2" y2="205.7" stroke="#64748b" stroke-width="3"/><polygon points="1072,200 1062.6,213.4 1055.8,198.0" fill="#64748b"/>
 <line x1="922" y1="266.55172413793105" x2="1194.2" y2="387.3" stroke="#64748b" stroke-width="3"/><polygon points="1207.0,393.0 1190.8,395.0 1197.6,379.6" fill="#64748b"/>
 </svg>

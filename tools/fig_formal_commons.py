@@ -20,23 +20,18 @@ PILOTS_LABEL = ("The PDEs and Symplectic Geometry workshops at SLMath are the fi
 DASH = ' stroke-dasharray="10 7"'
 
 
-def _tag(right, top, label, color, min_left=None):
-    """A small label sitting on the top border of a box, right-aligned, on a white patch.
+def _tag(right, top, label, color, size=22, left=None):
+    """A small label sitting on the top border of a box, on a white patch.
 
-    `label` may be a list of lines; extra lines stack upwards, so the last sits on the border.
-    `min_left` keeps a wide tag from running past the box's left edge."""
-    size, line_h = 22, 26
-    lines = [label] if isinstance(label, str) else label
-    tw = max(len(l) for l in lines) * size * 0.5 + 18
-    left = right - 22 - tw
-    if min_left is not None:
-        left = max(left, min_left)
-    extra = line_h * (len(lines) - 1)
-    out = [rect(left, top - 16 - extra, tw, 30 + extra, rx=4, fill="#ffffff")]
-    for i, l in enumerate(lines):
-        out.append(text(left + tw / 2, top + 7 - extra + i * line_h, escape(l), size=size, weight=600,
-                        fill=color))
-    return out
+    By default the patch is sized to the label and right-aligned 22px in from `right`. With
+    `left`, the patch spans exactly `left` to `right`, for a label that needs the box's full width."""
+    if left is None:
+        tw = len(label) * size * 0.5 + 18
+        left = right - 22 - tw
+    else:
+        tw = right - left
+    return [rect(left, top - 16, tw, 30, rx=4, fill="#ffffff"),
+            text(left + tw / 2, top + 7, escape(label), size=size, weight=600, fill=color)]
 
 
 def _node(x, y, w, h, label, sub=None, stroke=LINE, sw=2, fill_text=FC_INK, weight=400, dash=False, size=30):
@@ -107,9 +102,9 @@ def _diagram(pilots):
     # the left edges of the two boxes, with equal and opposite slopes. The network arrow lands
     # low on its box's left edge (NET_Y); the pipeline row sits at the height that makes the
     # slopes match.
-    boxes = [(0, 240, "Mathematicians", "Field workshops"),
-             (290, 330, "Field guides", "Sources, results, dependencies"),
-             (670, 240, "AI formalization", None)]
+    boxes = [(0, 270, "Mathematicians", "Field workshops"),
+             (320, 310, "Field guides", "Sources, results, dependencies"),
+             (680, 230, "AI formalization", None)]
     src_x = boxes[-1][0] + 4 + boxes[-1][1] + 8
     net = (NX - 8, NY + NH - 84)
     core = (cx - CW / 2 - 8, cy + CH / 2)
@@ -120,7 +115,7 @@ def _diagram(pilots):
         bx += 4
         if i == 0 and pilots:
             out += _node(bx, by, bw, BH, label, sub=sub, stroke=RUST, sw=2.5, dash=True)
-            out += _tag(bx + bw, by, "PDEs/Symplectic Geometry", RUST, min_left=bx + 6)
+            out += _tag(bx + bw - 15, by, "PDEs/Symplectic Geometry", RUST, size=20, left=bx + 15)
         elif i == 1 and pilots:
             out += _node(bx, by, bw, BH, label, sub=sub, stroke=FC_INK, dash=True)
             out += _tag(bx + bw, by, "Tau Ceti’s roadmaps", FC_INK)
