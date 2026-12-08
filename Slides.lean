@@ -120,7 +120,7 @@ state := "dense"
   * Deepmind's library released 4 days ago, depends on Tau Ceti, supports formalization of 24,000 arXiv papers
 * [Stacks](https://axiommath.ai/research/the-stacks-project-formalized/) and [CFSG](https://axiommath.ai/research/the-enormous-theorem-formalized/)
   * Axiom's recent libraries ([CFSG uses Tau Ceti](https://github.com/AxiomMath/CFSG/blob/main/lakefile.toml), [Stacks only uses Mathlib](https://github.com/AxiomMath/Stacks/blob/main/lakefile.toml))
-* [> 150](https://taucetiproject.org/growth.html#dependents) downstream repositories depend on Tau Ceti: expect 1,000s soon.
+* [> 180](https://taucetiproject.org/growth.html#dependents) downstream repositories depend on Tau Ceti: expect 1,000s soon.
 
 # Tau Ceti
 
@@ -347,21 +347,6 @@ Formal Commons draws on the work of both projects.
 
 :::class "big-result"
 A comprehensive library mathematicians own and can build on.
-:::
-
-# What you can do now
-
-:::class "big-result"
-Support library building in formal mathematics.
-:::
-
-- *Give library work credit* when you hire, review, or advise.
-- *Bring your field* to a workshop and help map its major sources, results, and constructions.
-- *Check the mathematics* in Lean definitions and theorem statements in your area.
-- *Meet the community* at workshops and on [Lean Zulip](https://leanprover.zulipchat.com/).
-
-:::class "key-box"
-This takes coordination among researchers, institutes, companies, and funders.
 :::
 
 # Thank you
