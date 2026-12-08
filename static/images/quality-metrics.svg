@@ -86,56 +86,54 @@
 <text x="1513.3" y="311" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">10%</text>
 <line x1="1720.0" y1="283" x2="1720.0" y2="289" stroke="#cbd5e1" stroke-width="1.5"/>
 <text x="1720.0" y="311" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">15%</text>
-<text x="330" y="371" font-size="26" font-weight="600" fill="#1e293b" text-anchor="start">Files repeating proof machinery</text>
+<text x="330" y="371" font-size="26" font-weight="600" fill="#1e293b" text-anchor="start">Repeated proof machinery per 1,000 lines</text>
 <text x="316" y="406.5" font-size="24" font-weight="400" fill="#1e293b" text-anchor="end">Mathlib</text>
-<rect x="330" y="390.0" width="99.8" height="17" fill="#1e293b"/>
-<path d="M409.0 398.5 H455.3 M409.0 394.5 V402.5 M455.3 394.5 V402.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
-<text x="463.3" y="405.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">16.1%</text>
+<rect x="330" y="390.0" width="127.1" height="17" fill="#1e293b"/>
+<path d="M427.6 398.5 H485.0 M427.6 394.5 V402.5 M485.0 394.5 V402.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+<text x="493.0" y="405.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">0.82</text>
 <text x="316" y="433.5" font-size="24" font-weight="400" fill="#1e293b" text-anchor="end">Tau Ceti</text>
-<rect x="330" y="417.0" width="106.6" height="17" fill="#a55328"/>
-<path d="M415.0 425.5 H462.5 M415.0 421.5 V429.5 M462.5 421.5 V429.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
-<text x="470.5" y="432.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">17.2%</text>
+<rect x="330" y="417.0" width="172.1" height="17" fill="#a55328"/>
+<path d="M461.8 425.5 H543.9 M461.8 421.5 V429.5 M543.9 421.5 V429.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+<text x="551.9" y="432.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">1.11</text>
 <text x="316" y="460.5" font-size="24" font-weight="400" fill="#1e293b" text-anchor="end">Formal Frontier</text>
-<rect x="330" y="444.0" width="213.3" height="17" fill="#a55328"/>
-<path d="M514.5 452.5 H574.1 M514.5 448.5 V456.5 M574.1 448.5 V456.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
-<text x="582.1" y="459.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">34.4%</text>
+<rect x="330" y="444.0" width="325.5" height="17" fill="#a55328"/>
+<path d="M613.7 452.5 H702.0 M613.7 448.5 V456.5 M702.0 448.5 V456.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+<text x="710.0" y="459.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">2.10</text>
 <text x="316" y="487.5" font-size="24" font-weight="400" fill="#1e293b" text-anchor="end">Lean Pool</text>
-<rect x="330" y="471.0" width="300.1" height="17" fill="#94a3b8"/>
-<path d="M598.8 479.5 H661.5 M598.8 475.5 V483.5 M661.5 475.5 V483.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
-<text x="669.5" y="486.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">48.4%</text>
+<rect x="330" y="471.0" width="299.1" height="17" fill="#94a3b8"/>
+<path d="M576.5 479.5 H691.2 M576.5 475.5 V483.5 M691.2 475.5 V483.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+<text x="699.2" y="486.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">1.93</text>
 <text x="316" y="514.5" font-size="24" font-weight="400" fill="#1e293b" text-anchor="end">FLT (Anthropic)</text>
-<rect x="330" y="498.0" width="315.0" height="17" fill="#94a3b8"/>
-<path d="M613.6 506.5 H676.3 M613.6 502.5 V510.5 M676.3 502.5 V510.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
-<text x="684.3" y="513.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">50.8%</text>
+<rect x="330" y="498.0" width="351.9" height="17" fill="#94a3b8"/>
+<path d="M649.3 506.5 H717.5 M649.3 502.5 V510.5 M717.5 502.5 V510.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+<text x="725.5" y="513.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">2.27</text>
 <text x="316" y="541.5" font-size="24" font-weight="400" fill="#1e293b" text-anchor="end">OpenAI Math</text>
-<rect x="330" y="525.0" width="256.7" height="17" fill="#94a3b8"/>
-<path d="M556.4 533.5 H618.1 M556.4 529.5 V537.5 M618.1 529.5 V537.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
-<text x="626.1" y="540.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">41.4%</text>
+<rect x="330" y="525.0" width="458.8" height="17" fill="#94a3b8"/>
+<path d="M716.0 533.5 H874.0 M716.0 529.5 V537.5 M874.0 529.5 V537.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+<text x="882.0" y="540.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">2.96</text>
 <text x="316" y="568.5" font-size="24" font-weight="400" fill="#1e293b" text-anchor="end">Finite simple groups (Axiom)</text>
-<rect x="330" y="552.0" width="334.8" height="17" fill="#94a3b8"/>
-<path d="M629.8 560.5 H699.2 M629.8 556.5 V564.5 M699.2 556.5 V564.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
-<text x="707.2" y="567.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">54.0%</text>
+<rect x="330" y="552.0" width="539.4" height="17" fill="#94a3b8"/>
+<path d="M818.2 560.5 H923.6 M818.2 556.5 V564.5 M923.6 556.5 V564.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+<text x="931.6" y="567.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">3.48</text>
 <text x="316" y="595.5" font-size="24" font-weight="400" fill="#1e293b" text-anchor="end">PaperLib (DeepMind)</text>
-<rect x="330" y="579.0" width="551.8" height="17" fill="#a55328"/>
-<path d="M834.5 587.5 H911.2 M834.5 583.5 V591.5 M911.2 583.5 V591.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
-<text x="919.2" y="594.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">89.0%</text>
+<rect x="330" y="579.0" width="327.0" height="17" fill="#a55328"/>
+<path d="M621.4 587.5 H692.7 M621.4 583.5 V591.5 M692.7 583.5 V591.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+<text x="700.7" y="594.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">2.11</text>
 <text x="316" y="622.5" font-size="24" font-weight="400" fill="#1e293b" text-anchor="end">Formal Papers (DeepMind)</text>
-<rect x="330" y="606.0" width="589.0" height="17" fill="#94a3b8"/>
-<path d="M880.7 614.5 H936.7 M880.7 610.5 V618.5 M936.7 610.5 V618.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
-<text x="944.7" y="621.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">95.0%</text>
+<rect x="330" y="606.0" width="376.7" height="17" fill="#94a3b8"/>
+<path d="M674.1 614.5 H737.6 M674.1 610.5 V618.5 M737.6 610.5 V618.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>
+<text x="745.6" y="621.5" font-size="22" font-weight="600" fill="#1e293b" text-anchor="start">2.43</text>
 <path d="M330 385 V628 H950" stroke="#cbd5e1" stroke-width="1.5" fill="none"/>
 <line x1="330.0" y1="628" x2="330.0" y2="634" stroke="#cbd5e1" stroke-width="1.5"/>
-<text x="330.0" y="656" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">0%</text>
-<line x1="454.0" y1="628" x2="454.0" y2="634" stroke="#cbd5e1" stroke-width="1.5"/>
-<text x="454.0" y="656" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">20%</text>
-<line x1="578.0" y1="628" x2="578.0" y2="634" stroke="#cbd5e1" stroke-width="1.5"/>
-<text x="578.0" y="656" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">40%</text>
-<line x1="702.0" y1="628" x2="702.0" y2="634" stroke="#cbd5e1" stroke-width="1.5"/>
-<text x="702.0" y="656" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">60%</text>
-<line x1="826.0" y1="628" x2="826.0" y2="634" stroke="#cbd5e1" stroke-width="1.5"/>
-<text x="826.0" y="656" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">80%</text>
+<text x="330.0" y="656" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">0</text>
+<line x1="485.0" y1="628" x2="485.0" y2="634" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="485.0" y="656" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">1</text>
+<line x1="640.0" y1="628" x2="640.0" y2="634" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="640.0" y="656" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">2</text>
+<line x1="795.0" y1="628" x2="795.0" y2="634" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="795.0" y="656" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">3</text>
 <line x1="950.0" y1="628" x2="950.0" y2="634" stroke="#cbd5e1" stroke-width="1.5"/>
-<text x="950.0" y="656" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">100%</text>
+<text x="950.0" y="656" font-size="20" font-weight="400" fill="#64748b" text-anchor="middle">4</text>
 <text x="1100" y="371" font-size="26" font-weight="600" fill="#1e293b" text-anchor="start">Definitions incorrect or needlessly narrow*</text>
 <rect x="1100" y="390.0" width="41.3" height="17" fill="#1e293b"/>
 <path d="M1120.3 398.5 H1178.1 M1120.3 394.5 V402.5 M1178.1 394.5 V402.5" stroke="#1e293b" stroke-width="1.5" fill="none"/>

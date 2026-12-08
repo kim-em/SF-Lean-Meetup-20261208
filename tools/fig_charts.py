@@ -38,25 +38,27 @@ QM_PANELS = [
       _m("4.0", 4.0, 2.30, 6.86), _m("13.0", 13.0, 9.66, 17.28),
       _m("17.3", 17.3, 13.47, 22.02), _m("16.0", 16.0, 12.29, 20.57),
       _m("23.3", 23.3, 18.90, 28.44),
-      _m("8.0", 8.0, 4.11, 15.00), _m("6.0", 6.0, 2.78, 12.48)]),
+      _m("8.0", 8.0, 4.11, 15.00), _m("6.0", 6.0, 2.78, 12.48)], "%"),
     ("Theorems whose result Mathlib already has", 15, 5,
      [_na("the reference"), _m("3.5", 3.5, 2.53, 4.83),
       _m("4.5", 4.5, 3.38, 5.97), _m("5.8", 5.8, 4.51, 7.42),
       _m("11.8", 11.8, 9.95, 13.95), _m("2.7", 2.7, 1.36, 5.17),
       _m("5.0", 5.0, 3.05, 8.08),
-      _m("3.0", 3.0, 1.03, 8.45), _m("3.0", 3.0, 1.03, 8.45)]),
-    ("Files repeating proof machinery", 100, 20,
-     [_m("16.1", 16.1, 12.74, 20.21), _m("17.2", 17.2, 13.71, 21.37),
-      _m("34.4", 34.4, 29.76, 39.37), _m("48.4", 48.4, 43.35, 53.46),
-      _m("50.8", 50.8, 45.74, 55.85), _m("41.4", 41.4, 36.51, 46.47),
-      _m("54.0", 54.0, 48.35, 59.55),
-      _m("89.0", 89.0, 81.37, 93.75), _m("95.0", 95.0, 88.82, 97.85)]),
+      _m("3.0", 3.0, 1.03, 8.45), _m("3.0", 3.0, 1.03, 8.45)], "%"),
+    # Sonnet findings per 1,000 lines, with bootstrap 95% intervals over files (same blog post).
+    # Per-file rates mostly measure file length, and DeepMind's files are about five times longer.
+    ("Repeated proof machinery per 1,000 lines", 4, 1,
+     [_m("0.82", 0.82, 0.63, 1.00), _m("1.11", 1.11, 0.85, 1.38),
+      _m("2.10", 2.10, 1.83, 2.40), _m("1.93", 1.93, 1.59, 2.33),
+      _m("2.27", 2.27, 2.06, 2.50), _m("2.96", 2.96, 2.49, 3.51),
+      _m("3.48", 3.48, 3.15, 3.83),
+      _m("2.11", 2.11, 1.88, 2.34), _m("2.43", 2.43, 2.22, 2.63)], ""),
     ("Definitions incorrect or needlessly narrow*", 15, 5,
      [_m("1.0", 1.0, 0.49, 1.89), _m("1.2", 1.2, 0.67, 2.15),
       _m("3.8", 3.8, 2.64, 5.36), _m("8.3", 8.3, 5.95, 11.50),
       _na("no docstrings to check against"), _na("not measured"),
       _na("not measured"),
-      _na("not measured"), _na("not measured")]),
+      _na("not measured"), _na("not measured")], "%"),
 ]
 
 QM_W = 1800
@@ -70,7 +72,7 @@ QM_TITLE_H = 40    # title baseline to first row top
 QM_PANEL_GAP = 34
 
 
-def _qm_panel(x0, y0, title, maximum, step, observations, labels):
+def _qm_panel(x0, y0, title, maximum, step, observations, unit, labels):
     """A panel whose track starts at x0 and whose title baseline is at y0; returns (body, bottom)."""
     out = [text(x0, y0, escape(title), size=26, weight=600, fill=C_INK, anchor="start")]
     top = y0 + QM_TITLE_H - 26
@@ -90,14 +92,14 @@ def _qm_panel(x0, y0, title, maximum, step, observations, labels):
         lo, hi = scale(lower), scale(upper)
         out.append(f'<path d="M{lo:.1f} {cy} H{hi:.1f} M{lo:.1f} {cy - 4} V{cy + 4} '
                    f'M{hi:.1f} {cy - 4} V{cy + 4}" stroke="{C_INK}" stroke-width="1.5" fill="none"/>')
-        out.append(text(f"{hi + 8:.1f}", cy + 7, f"{label}%", size=22, weight=600, fill=C_INK, anchor="start"))
+        out.append(text(f"{hi + 8:.1f}", cy + 7, f"{label}{unit}", size=22, weight=600, fill=C_INK, anchor="start"))
     bottom = top + len(observations) * QM_ROW
     # Axis: the left spine, the baseline, ticks and labels.
     out.append(f'<path d="M{x0} {top} V{bottom} H{x0 + QM_TRACK}" stroke="{C_AXIS}" stroke-width="1.5" fill="none"/>')
     for k in range(maximum // step + 1):
         tx = scale(k * step)
         out.append(f'<line x1="{tx:.1f}" y1="{bottom}" x2="{tx:.1f}" y2="{bottom + 6}" stroke="{C_AXIS}" stroke-width="1.5"/>')
-        out.append(text(f"{tx:.1f}", bottom + 28, f"{k * step}%", size=20, fill=C_LABEL))
+        out.append(text(f"{tx:.1f}", bottom + 28, f"{k * step}{unit}", size=20, fill=C_LABEL))
     return out, bottom + 28
 
 
@@ -108,8 +110,8 @@ def quality_metrics():
     for r in range(2):
         bottoms = []
         for c in range(2):
-            title, maximum, step, obs = QM_PANELS[2 * r + c]
-            out, b = _qm_panel(xs[c], y, title, maximum, step, obs, labels=(c == 0))
+            title, maximum, step, obs, unit = QM_PANELS[2 * r + c]
+            out, b = _qm_panel(xs[c], y, title, maximum, step, obs, unit, labels=(c == 0))
             body += out
             bottoms.append(b)
         y = max(bottoms) + QM_PANEL_GAP + 26
