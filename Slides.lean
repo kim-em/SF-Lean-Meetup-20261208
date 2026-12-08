@@ -245,7 +245,7 @@ Following Brown, _Cohomology of Groups_, §II.4.
 {image "static/images/quality-metrics.svg"}[Quality metrics]
 
 :::footer
-[Rémy Degenne and Kim Morrison](https://github.com/RemyDegenne/lean-quality-indicators) used AI judges on random samples from pinned snapshots. Whiskers show 95% intervals. \*Definitions use the Opus 5.5 judge. DeepMind: 100 samples.
+[Rémy Degenne and Kim Morrison](https://github.com/RemyDegenne/lean-quality-indicators) used AI judges on random samples from pinned snapshots. Whiskers show 95% intervals. DeepMind: 100 samples.
 :::
 
 :::notes

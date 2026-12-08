@@ -53,12 +53,6 @@ QM_PANELS = [
       _m("2.27", 2.27, 2.06, 2.50), _m("2.96", 2.96, 2.49, 3.51),
       _m("3.48", 3.48, 3.15, 3.83),
       _m("2.11", 2.11, 1.88, 2.34), _m("2.43", 2.43, 2.22, 2.63)], ""),
-    ("Definitions incorrect or needlessly narrow*", 15, 5,
-     [_m("1.0", 1.0, 0.49, 1.89), _m("1.2", 1.2, 0.67, 2.15),
-      _m("3.8", 3.8, 2.64, 5.36), _m("8.3", 8.3, 5.95, 11.50),
-      _na("no docstrings to check against"), _na("not measured"),
-      _na("not measured"),
-      _na("not measured"), _na("not measured")], "%"),
 ]
 
 QM_W = 1800
@@ -66,8 +60,8 @@ QM_LABEL_W = 330   # row-label column, left panels only
 QM_INSET = 80      # room right of each track for the value labels
 QM_GAP = 70        # between the two panel columns
 QM_TRACK = (QM_W - QM_LABEL_W - 2 * QM_INSET - QM_GAP) // 2
-QM_ROW = 27
-QM_BAR = 17
+QM_ROW = 30
+QM_BAR = 19
 QM_TITLE_H = 40    # title baseline to first row top
 QM_PANEL_GAP = 34
 
@@ -107,27 +101,29 @@ def quality_metrics():
     body = []
     xs = [QM_LABEL_W, QM_LABEL_W + QM_TRACK + QM_INSET + QM_GAP]
     y = 26
+    # Three panels: two on top, one bottom left, and the legend in the bottom-right cell.
     for r in range(2):
         bottoms = []
         for c in range(2):
+            if 2 * r + c >= len(QM_PANELS):
+                continue
             title, maximum, step, obs, unit = QM_PANELS[2 * r + c]
             out, b = _qm_panel(xs[c], y, title, maximum, step, obs, unit, labels=(c == 0))
             body += out
             bottoms.append(b)
+        if r == 1:
+            legend_top = y
+            bottom = max(bottoms)
         y = max(bottoms) + QM_PANEL_GAP + 26
-    # Legend, centred.
-    # Label widths in px at 24px Source Sans 3, measured from a rendering.
-    legend = [("Written by people", "human", 176), ("AI, built as a library", "library", 190),
-              ("AI, one result at a time", "project", 223)]
-    size, sq, gap = 24, 18, 56
-    widths = [sq + 10 + w for _, _, w in legend]
-    lx = (QM_W - sum(widths) - gap * (len(legend) - 1)) / 2
-    ly = y - 4
-    for (s, cat, _), w in zip(legend, widths):
-        body.append(f'<rect x="{lx:.1f}" y="{ly - sq + 2}" width="{sq}" height="{sq}" fill="{CATEGORY[cat]}"/>')
-        body.append(text(f"{lx + sq + 10:.1f}", ly, s, size=size, fill=C_INK, anchor="start"))
-        lx += w + gap
-    return svg(QM_W, ly + 10, "Quality metrics of Lean libraries written by people and by AI", body)
+    legend = [("Written by people", "human"), ("AI, built as a library", "library"),
+              ("AI, one result at a time", "project")]
+    size, sq = 24, 18
+    lx, ly = xs[1], legend_top + QM_TITLE_H + 10
+    for s, cat in legend:
+        body.append(f'<rect x="{lx}" y="{ly - sq + 2}" width="{sq}" height="{sq}" fill="{CATEGORY[cat]}"/>')
+        body.append(text(f"{lx + sq + 10}", ly, s, size=size, fill=C_INK, anchor="start"))
+        ly += 40
+    return svg(QM_W, bottom + 10, "Quality metrics of Lean libraries written by people and by AI", body)
 
 
 # ── Formal Frontier dependency graph ───────────────────────────────────
