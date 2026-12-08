@@ -15,6 +15,7 @@ QM_LIBRARIES = [
     ("Mathlib", "human"), ("Tau Ceti", "library"), ("Formal Frontier", "library"),
     ("Lean Pool", "project"), ("FLT (Anthropic)", "project"), ("OpenAI Math", "project"),
     ("Finite simple groups (Axiom)", "project"),
+    ("PaperLib (DeepMind)", "library"), ("Formal Papers (DeepMind)", "project"),
 ]
 
 
@@ -28,27 +29,34 @@ def _na(reason):
 
 # Percentages and 95% intervals from Adam Topaz's October 2026 slide.
 # Interval endpoints were read from the plotted coordinates and rounded to two decimals.
+# The last two rows (DeepMind, n = 100 Sonnet samples) are from the 2026-12-07 edit of
+# https://taucetiproject.org/blog/2026-10-28-simple-quality-indicators-for-lean-libraries/
+# with Wilson 95% intervals.
 QM_PANELS = [
     ("Theorems with an unnecessary hypothesis", 30, 5,
      [_m("2.0", 2.0, 0.92, 4.29), _m("4.0", 4.0, 2.30, 6.86),
       _m("4.0", 4.0, 2.30, 6.86), _m("13.0", 13.0, 9.66, 17.28),
       _m("17.3", 17.3, 13.47, 22.02), _m("16.0", 16.0, 12.29, 20.57),
-      _m("23.3", 23.3, 18.90, 28.44)]),
+      _m("23.3", 23.3, 18.90, 28.44),
+      _m("8.0", 8.0, 4.11, 15.00), _m("6.0", 6.0, 2.78, 12.48)]),
     ("Theorems whose result Mathlib already has", 15, 5,
      [_na("the reference"), _m("3.5", 3.5, 2.53, 4.83),
       _m("4.5", 4.5, 3.38, 5.97), _m("5.8", 5.8, 4.51, 7.42),
       _m("11.8", 11.8, 9.95, 13.95), _m("2.7", 2.7, 1.36, 5.17),
-      _m("5.0", 5.0, 3.05, 8.08)]),
-    ("Files repeating proof machinery", 60, 10,
+      _m("5.0", 5.0, 3.05, 8.08),
+      _m("3.0", 3.0, 1.03, 8.45), _m("3.0", 3.0, 1.03, 8.45)]),
+    ("Files repeating proof machinery", 100, 20,
      [_m("16.1", 16.1, 12.74, 20.21), _m("17.2", 17.2, 13.71, 21.37),
       _m("34.4", 34.4, 29.76, 39.37), _m("48.4", 48.4, 43.35, 53.46),
       _m("50.8", 50.8, 45.74, 55.85), _m("41.4", 41.4, 36.51, 46.47),
-      _m("54.0", 54.0, 48.35, 59.55)]),
+      _m("54.0", 54.0, 48.35, 59.55),
+      _m("89.0", 89.0, 81.37, 93.75), _m("95.0", 95.0, 88.82, 97.85)]),
     ("Definitions incorrect or needlessly narrow*", 15, 5,
      [_m("1.0", 1.0, 0.49, 1.89), _m("1.2", 1.2, 0.67, 2.15),
       _m("3.8", 3.8, 2.64, 5.36), _m("8.3", 8.3, 5.95, 11.50),
       _na("no docstrings to check against"), _na("not measured"),
-      _na("not measured")]),
+      _na("not measured"),
+      _na("not measured"), _na("not measured")]),
 ]
 
 QM_W = 1800
@@ -56,8 +64,8 @@ QM_LABEL_W = 330   # row-label column, left panels only
 QM_INSET = 80      # room right of each track for the value labels
 QM_GAP = 70        # between the two panel columns
 QM_TRACK = (QM_W - QM_LABEL_W - 2 * QM_INSET - QM_GAP) // 2
-QM_ROW = 34
-QM_BAR = 20
+QM_ROW = 27
+QM_BAR = 17
 QM_TITLE_H = 40    # title baseline to first row top
 QM_PANEL_GAP = 34
 
