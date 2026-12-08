@@ -1,4 +1,4 @@
-name = "slmath"
+name = "sfleanmeetup"
 defaultTargets = ["generate-slides"]
 
 [[require]]

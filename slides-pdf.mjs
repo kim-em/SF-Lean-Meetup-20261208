@@ -96,8 +96,8 @@ async function connect(url) {
 
 async function exportPdf(output = destination) {
   const server = await serveSlides();
-  const profile = await mkdtemp(join(tmpdir(), 'slmath-chromium-'));
-  const staging = await mkdtemp(join(dirname(output), '.slmath-pdf-'));
+  const profile = await mkdtemp(join(tmpdir(), 'deck-chromium-'));
+  const staging = await mkdtemp(join(dirname(output), '.deck-pdf-'));
   const browser = spawn(environment.CHROMIUM || 'chromium', [
     '--headless', '--remote-debugging-port=0', '--disable-background-networking',
     '--no-first-run', '--no-default-browser-check', `--user-data-dir=${profile}`,

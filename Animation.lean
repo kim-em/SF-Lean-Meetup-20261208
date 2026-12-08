@@ -14,7 +14,7 @@ iframe's title, for screen readers, like the alt text of `{image}`. The PDF expo
 
 /-- The online deck, which the PDF links animations to. -/
 public meta def onlineDeck : String :=
-  "https://kim-em.github.io/Formalization-of-PDEs-at-SLMath-20261207/"
+  "https://kim-em.github.io/SF-Lean-Meetup-20261208/"
 
 public meta structure AnimationArgs where
   /-- The animation's file in `static/`, copied next to the deck by `Main.lean`. -/

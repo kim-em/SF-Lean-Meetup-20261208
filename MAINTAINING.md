@@ -11,11 +11,11 @@
 - `node slides-pdf.mjs --watch` runs `tools/figures.py` and rebuilds the HTML and PDF on every change. It needs Chromium, `pdfinfo` and `pdfunite`; set `CHROMIUM` if Chromium is not on `PATH`. It does not reload its own code, so restart it after editing `slides-pdf.mjs`. To keep it running independently of any terminal:
 
   ```
-  systemd-run --user --unit=slmath-pdf-watch -p WorkingDirectory=$PWD -p Restart=on-failure \
+  systemd-run --user --unit=sf-meetup-pdf-watch -p WorkingDirectory=$PWD -p Restart=on-failure \
     --setenv=CHROMIUM=/path/to/chromium --setenv=PATH="$PATH" "$(command -v node)" $PWD/slides-pdf.mjs --watch
   ```
 
-  Logs: `journalctl --user -u slmath-pdf-watch -f`. Use `systemctl --user restart slmath-pdf-watch` rather than `stop`, which deletes the transient unit.
+  Logs: `journalctl --user -u sf-meetup-pdf-watch -f`. Use `systemctl --user restart sf-meetup-pdf-watch` rather than `stop`, which deletes the transient unit.
 - Builds warn that `Main.lean` imports VersoSlides without the module system. That is expected: `Main` imports `Slides`, and VersoSlides advises against making slides a module for now.
 
 ## Refreshing the Tau Ceti growth chart

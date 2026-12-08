@@ -25,7 +25,7 @@ state := "title"
 *Kim Morrison*
 :::
 
-Lean FRO - December 7 2026
+Lean FRO - December 8 2026
 
 :::class "title-qr"
 {image "static/images/deck-qr.svg"}[QR code linking to these slides online]
@@ -413,7 +413,7 @@ See also
 * I'm talking again tomorrow at the [SF Lean Meetup](https://luma.com/80dyt63h?lm_source=embed)
 
 :::class "event"
-This slide deck was built in Verso: [kim-em/Formalization-of-PDEs-at-SLMath-20261207](https://github.com/kim-em/Formalization-of-PDEs-at-SLMath-20261207)
+This slide deck was built in Verso: [kim-em/SF-Lean-Meetup-20261208](https://github.com/kim-em/SF-Lean-Meetup-20261208)
 :::
 
 # References
