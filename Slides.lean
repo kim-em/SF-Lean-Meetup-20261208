@@ -125,10 +125,10 @@ state := "dense"
 # Tau Ceti
 
 ::::hstack
-[{image "static/images/tauceti-growth.png"}[Chart of Tau Ceti's lines of Lean from June 3 to December 6, reaching 14,794,016.]](https://taucetiproject.org/growth.html#loc)
+[{image "static/images/tauceti-growth.png"}[Chart of Tau Ceti's lines of Lean from June 3 to December 7, reaching 15,020,156.]](https://taucetiproject.org/growth.html#loc)
 
 :::vstack
-Today at 14,800,000 lines of code, 6x the size of Mathlib, and adding "another Mathlib" *every week*.
+Today at 15,000,000 lines of code, 6x the size of Mathlib, and adding "another Mathlib" *every week*.
 
 We think we can grow even faster: the backend systems are now whirring along, and we can pour in more inference.
 :::
