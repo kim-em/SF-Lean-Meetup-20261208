@@ -117,7 +117,7 @@ state := "dense"
   * a "universal library", that everyone will depend on
   * always defers to Mathlib, but _much_ faster
 * [formal-papers](https://github.com/google-deepmind/formal-papers)
-  * Deepmind's library released 2 days ago, depends on Tau Ceti, supports formalization of 24,000 arXiv papers
+  * Deepmind's library released 4 days ago, depends on Tau Ceti, supports formalization of 24,000 arXiv papers
 * [Stacks](https://axiommath.ai/research/the-stacks-project-formalized/) and [CFSG](https://axiommath.ai/research/the-enormous-theorem-formalized/)
   * Axiom's recent libraries ([CFSG uses Tau Ceti](https://github.com/AxiomMath/CFSG/blob/main/lakefile.toml), [Stacks only uses Mathlib](https://github.com/AxiomMath/Stacks/blob/main/lakefile.toml))
 * [> 150](https://taucetiproject.org/growth.html#dependents) downstream repositories depend on Tau Ceti: expect 1,000s soon.
