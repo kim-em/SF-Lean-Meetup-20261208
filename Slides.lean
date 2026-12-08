@@ -411,13 +411,14 @@ state := "references"
 17. OpenAI: [Matrix multiplication exponent ω = 9/4](https://github.com/openai/math/blob/main/lean/docs/107.md)
 18. Google DeepMind: [Formal Papers](https://github.com/google-deepmind/formal-papers)
 19. OpenAI: [¬SPC₄](https://github.com/openai/math/blob/main/lean/docs/381.md)
-20. The mathlib Community: [The Lean mathematical library](https://mathlib.org/). CPP 2020
-21. The Tau Ceti Project: [Tau Ceti](https://taucetiproject.org/)
-22. Mathlib Initiative: [Formal Frontier](https://github.com/FormalFrontier)
-23. Degenne, R., Morrison, K.: [lean-quality-indicators](https://github.com/RemyDegenne/lean-quality-indicators)
-24. Avigad, J., Buzzard, K., Commelin, J., Degenne, R., Morrison, K., Nash, O., Topaz, A.: [How to formalize all of mathematics](https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/)
-25. ICARM: [Formal Commons workshop](https://icarm.io/events/2026/formal-commons/)
-26. Topaz, A.: [Building the Formal Commons](https://formal-commons-talk.pages.dev/). 29 October 2026
-27. Shi, J.: [Bridging the LMFDB and Lean & auto-formalization via Tau Ceti](https://taucetiproject.org/blog/2026-12-06-jane-shis-slides-from-the-fields-institute/). Fields Institute, 16 November 2026
+20. Alpöge, L.: [abc, Vojta, Zilber–Pink?](https://x.com/__alpoge__/status/2130080183470411888)
+21. The mathlib Community: [The Lean mathematical library](https://mathlib.org/). CPP 2020
+22. The Tau Ceti Project: [Tau Ceti](https://taucetiproject.org/)
+23. Mathlib Initiative: [Formal Frontier](https://github.com/FormalFrontier)
+24. Degenne, R., Morrison, K.: [lean-quality-indicators](https://github.com/RemyDegenne/lean-quality-indicators)
+25. Avigad, J., Buzzard, K., Commelin, J., Degenne, R., Morrison, K., Nash, O., Topaz, A.: [How to formalize all of mathematics](https://xenaproject.wordpress.com/2026/10/16/how-to-formalize-all-of-mathematics/)
+26. ICARM: [Formal Commons workshop](https://icarm.io/events/2026/formal-commons/)
+27. Topaz, A.: [Building the Formal Commons](https://formal-commons-talk.pages.dev/). 29 October 2026
+28. Shi, J.: [Bridging the LMFDB and Lean & auto-formalization via Tau Ceti](https://taucetiproject.org/blog/2026-12-06-jane-shis-slides-from-the-fields-institute/). Fields Institute, 16 November 2026
 ::::
 :::::

@@ -54,12 +54,14 @@ MILESTONES = [
      "https://github.com/google-deepmind/formal-papers", "2026-12-04", 414, "left"),
     (["¬SPC₄"], "Dec 4 · OpenAI · claimed disproof",
      "https://github.com/openai/math/blob/main/lean/docs/381.md", "2026-12-04", 445, "left"),
+    (["abc, Vojta, Zilber–Pink?"], "Dec 7 · Levent",
+     "https://x.com/__alpoge__/status/2130080183470411888", "2026-12-07", 476, "left"),
 ]
 
-W, H = 1800, 790
+W, H = 1800, 850
 X0, X1 = 30, 1780          # plot extent; X0 leaves room for the centred "2021" label
 AXIS_Y = 44
-FIRST, LAST = date(2021, 1, 1), date(2026, 12, 6)
+FIRST, LAST = date(2021, 1, 1), date(2026, 12, 8)
 TITLE, DETAIL, TICK = 26, 22, 22
 GAP = 12                    # horizontal gap between stem and label
 
