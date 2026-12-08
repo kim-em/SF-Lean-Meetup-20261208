@@ -12,7 +12,7 @@ W, H = 1800, 600
 WORKFLOW_LABEL = ("Mathematicians write field guides at workshops. AI agents use the guides to build "
                   "interdependent theory libraries. Mature material moves into the Formal Commons core, "
                   "and Mathlib maintainers choose what to adopt.")
-PILOTS_LABEL = ("The PDEs at SLMath workshop is a first field workshop. "
+PILOTS_LABEL = ("The PDEs and Symplectic Geometry workshops at SLMath are the first field workshops. "
                 "Tau Ceti's roadmaps are a starting point for field guides. Tau Ceti and Formal Frontier both run AI "
                 "formalization pipelines; Formal Frontier has interdependent theory libraries. Tau Ceti contributes "
                 "experience maintaining a coherent library built on Mathlib.")
@@ -20,12 +20,23 @@ PILOTS_LABEL = ("The PDEs at SLMath workshop is a first field workshop. "
 DASH = ' stroke-dasharray="10 7"'
 
 
-def _tag(right, top, label, color):
-    """A small label sitting on the top border of a box, right-aligned, on a white patch."""
-    size = 22
-    tw = len(label) * size * 0.5 + 18
-    return [rect(right - 22 - tw, top - 16, tw, 30, rx=4, fill="#ffffff"),
-            text(right - 22 - tw / 2, top + 7, escape(label), size=size, weight=600, fill=color)]
+def _tag(right, top, label, color, min_left=None):
+    """A small label sitting on the top border of a box, right-aligned, on a white patch.
+
+    `label` may be a list of lines; extra lines stack upwards, so the last sits on the border.
+    `min_left` keeps a wide tag from running past the box's left edge."""
+    size, line_h = 22, 26
+    lines = [label] if isinstance(label, str) else label
+    tw = max(len(l) for l in lines) * size * 0.5 + 18
+    left = right - 22 - tw
+    if min_left is not None:
+        left = max(left, min_left)
+    extra = line_h * (len(lines) - 1)
+    out = [rect(left, top - 16 - extra, tw, 30 + extra, rx=4, fill="#ffffff")]
+    for i, l in enumerate(lines):
+        out.append(text(left + tw / 2, top + 7 - extra + i * line_h, escape(l), size=size, weight=600,
+                        fill=color))
+    return out
 
 
 def _node(x, y, w, h, label, sub=None, stroke=LINE, sw=2, fill_text=FC_INK, weight=400, dash=False, size=30):
@@ -109,7 +120,7 @@ def _diagram(pilots):
         bx += 4
         if i == 0 and pilots:
             out += _node(bx, by, bw, BH, label, sub=sub, stroke=RUST, sw=2.5, dash=True)
-            out += _tag(bx + bw, by, "PDEs at SLMath", RUST)
+            out += _tag(bx + bw, by, "PDEs/Symplectic Geometry", RUST, min_left=bx + 6)
         elif i == 1 and pilots:
             out += _node(bx, by, bw, BH, label, sub=sub, stroke=FC_INK, dash=True)
             out += _tag(bx + bw, by, "Tau Ceti’s roadmaps", FC_INK)
